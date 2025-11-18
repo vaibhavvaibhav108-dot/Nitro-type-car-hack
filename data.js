@@ -1,5 +1,5 @@
 function hackmoney (needed_money){
-    //to be passed as a string for example "$1,956,458,897"
+    //to be passed as a string for example "$100,100,100,100"
     document.getElementsByClassName('profile-invCount')[0].innerHTML = needed_money;
 }
 function hackcars(needed_cars){
